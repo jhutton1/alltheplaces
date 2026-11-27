@@ -11,7 +11,6 @@ class MinisoGBSpider(JSONBlobSpider):
     name = "miniso_gb"
     item_attributes = {"brand": "Miniso", "brand_wikidata": "Q20732498"}
     start_urls = ["https://minisoshop.co.uk/psstore-locator/ajax/search/?q=&is_region=0&view_all=1&_=1785238195920"]
-    requires_proxy = "GB"
     custom_settings = {
         "ROBOTSTXT_OBEY": False,
         "DEFAULT_REQUEST_HEADERS": {
