@@ -15,7 +15,6 @@ class RibolaHRSpider(JSONBlobSpider):
         "brand_wikidata": "Q65124070",
     }
     start_urls = ["https://ribola.hr/wp-admin/admin-ajax.php?action=asl_load_stores"]
-    requires_proxy = "HR"
 
     def post_process_item(self, item: Feature, response: TextResponse, feature: dict) -> Iterable[Feature]:
         item["branch"] = item.pop("name").removeprefix("Ribola ")
